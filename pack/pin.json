@@ -1,0 +1,8 @@
+{
+  "scope": "files",
+  "sha256": "af6d993f94789e23eb92388ededd9494562e21a344753aff65445afc639f7e9b",
+  "stateRoot": "sha256-cc5d98173ffb81b6801de8da5c1a610457799a2638af6f31cac29fa3fd864b16",
+  "bytes": 326114,
+  "chunks": 232,
+  "license": "Apache-2.0"
+}
